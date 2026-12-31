@@ -421,6 +421,7 @@
 | **LLMs-in-Finance (Notebooks)** | [hananedupouy/LLMs-in-Finance](https://github.com/hananedupouy/LLMs-in-Finance) | Hands-on Jupyter notebooks with OpenAI Agents SDK, Claude, AutoGen, LlamaIndex, CrewAI for finance. | ![Stars](https://img.shields.io/github/stars/hananedupouy/LLMs-in-Finance?style=flat-square&color=gold) |
 | **FinNLP-Progress** | [YangLinyi/FinNLP-Progress](https://github.com/YangLinyi/FinNLP-Progress) | Tracks NLP progress in finance: datasets, papers, and SOTA results. | ![Stars](https://img.shields.io/github/stars/YangLinyi/FinNLP-Progress?style=flat-square&color=gold) |
 | **finllm-apps** | [tinztwins/finllm-apps](https://github.com/tinztwins/finllm-apps) | Collection of LLM apps in finance using RAG and AI agents with open-source models. | ![Stars](https://img.shields.io/github/stars/tinztwins/finllm-apps?style=flat-square&color=gold) |
+| **FinRobot provisional-figure evaluation** | [Case and results](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/finrobot) | Tests whether a financial agent preserves a provisional-data qualifier after calculating a value from a fictional financial note. | Worked example |
 
 ---
 
